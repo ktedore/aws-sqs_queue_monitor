@@ -1,0 +1,5 @@
+{
+    "SQS_QUEUE_URL": "Your SQS queue URL here",
+    "AWS_REGION": "Your AWS region here",
+    "DEFAULT_POLL_INTERVAL": 60
+}
